@@ -1,0 +1,1213 @@
+/* ===================================================
+   GOOGLE FONT
+=================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===================================================
+   RESET
+=================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    font-size:62.5%;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#F4F7FB;
+    color:#222;
+    overflow-x:hidden;
+    line-height:1.6;
+}
+
+/* ===================================================
+   COLORS
+=================================================== */
+
+:root{
+
+    --primary:#1E3A8A;
+    --secondary:#3B82F6;
+
+    --background:#F4F7FB;
+
+    --white:#ffffff;
+
+    --text:#222222;
+
+    --text-light:#666666;
+
+    --border:#D6DCE5;
+
+    --shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+/* ===================================================
+   CONTAINER
+=================================================== */
+
+.container{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+/* ===================================================
+   HEADER
+=================================================== */
+
+header{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    background:var(--white);
+
+    box-shadow:0 2px 15px rgba(0,0,0,.08);
+
+    z-index:1000;
+
+}
+
+header .container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:2rem 0;
+
+}
+
+/* ===================================================
+   LOGO
+=================================================== */
+
+.logo{
+
+    font-size:3rem;
+
+    font-weight:700;
+
+    color:var(--primary);
+
+}
+
+/* ===================================================
+   NAVIGATION
+=================================================== */
+
+nav{
+
+    display:flex;
+
+    gap:3rem;
+
+}
+
+nav a{
+
+    font-size:1.7rem;
+
+    color:var(--text);
+
+    font-weight:500;
+
+    transition:.3s;
+
+    padding-bottom:.4rem;
+
+    border-bottom:3px solid transparent;
+
+}
+
+nav a:hover{
+
+    color:var(--primary);
+
+    border-color:var(--primary);
+
+}
+
+nav a.active{
+
+    color:var(--primary);
+
+    border-color:var(--primary);
+
+}
+
+/* ===================================================
+   COMMON SECTION
+=================================================== */
+
+section{
+
+    padding:11rem 0 8rem;
+
+}
+
+section h2{
+
+    text-align:center;
+
+    font-size:4rem;
+
+    color:var(--primary);
+
+    margin-bottom:5rem;
+
+    position:relative;
+
+}
+
+section h2::after{
+
+    content:"";
+
+    width:80px;
+
+    height:4px;
+
+    background:var(--secondary);
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:-15px;
+
+    transform:translateX(-50%);
+
+    border-radius:10px;
+
+}
+
+/* ===================================================
+   HOME SECTION
+=================================================== */
+
+.home{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.home .container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:8rem;
+
+    flex-wrap:wrap;
+
+}
+
+/* ===================================================
+   PROFILE IMAGE
+=================================================== */
+
+.profile-img{
+
+    flex:1;
+
+    text-align:center;
+
+}
+
+.profile-img img{
+
+    width:300px;
+
+    height:300px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:8px solid var(--primary);
+
+    box-shadow:var(--shadow);
+
+    transition:.4s;
+
+}
+
+.profile-img img:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* ===================================================
+   HOME CONTENT
+=================================================== */
+
+.home-content{
+
+    flex:2;
+
+}
+
+.home-content h1{
+
+    font-size:5.5rem;
+
+    color:var(--primary);
+
+    margin-bottom:1rem;
+
+}
+
+.home-content h3{
+
+    font-size:2.8rem;
+
+    font-weight:600;
+
+    color:var(--secondary);
+
+    margin-bottom:2rem;
+
+}
+
+.home-content p{
+
+    font-size:1.8rem;
+
+    color:var(--text-light);
+
+    max-width:700px;
+
+    margin-bottom:3rem;
+
+}
+
+/* ===================================================
+   DOWNLOAD BUTTON
+=================================================== */
+
+.btn{
+
+    display:inline-block;
+
+    background:var(--primary);
+
+    color:white;
+
+    font-size:1.8rem;
+
+    padding:1.4rem 3.5rem;
+
+    border-radius:40px;
+
+    transition:.3s;
+
+    font-weight:600;
+
+    box-shadow:var(--shadow);
+
+}
+
+.btn:hover{
+
+    background:var(--secondary);
+
+    transform:translateY(-5px);
+
+}
+
+/* ===================================================
+   COMMON CARD DESIGN
+=================================================== */
+
+.card{
+
+    background:var(--white);
+
+    padding:3rem;
+
+    border-radius:15px;
+
+    margin-bottom:3rem;
+
+    box-shadow:var(--shadow);
+
+    border-left:6px solid var(--primary);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.card h3{
+
+    font-size:2.4rem;
+
+    color:var(--primary);
+
+    margin-bottom:1.5rem;
+
+}
+
+.card p{
+
+    font-size:1.7rem;
+
+    color:var(--text-light);
+
+}
+
+.card ul{
+
+    margin-top:1.5rem;
+
+    margin-left:2rem;
+
+}
+
+.card ul li{
+
+    font-size:1.7rem;
+
+    color:var(--text-light);
+
+    margin-bottom:1rem;
+
+}
+
+/* ===================================================
+   PART 2
+   PROFILE
+=================================================== */
+
+.profile{
+    background:#ffffff;
+}
+
+.profile p{
+    max-width:900px;
+    margin:0 auto;
+    text-align:center;
+    font-size:1.8rem;
+    color:var(--text-light);
+    line-height:1.9;
+}
+
+/* ===================================================
+   EDUCATION
+=================================================== */
+
+.education{
+    background:#F8FAFC;
+}
+
+.education .card{
+    max-width:900px;
+    margin:3rem auto;
+}
+
+.education .card h3{
+    font-size:2.5rem;
+}
+
+.education .card p{
+    font-size:1.7rem;
+    margin-top:.8rem;
+}
+
+/* ===================================================
+   SKILLS
+=================================================== */
+
+.skills{
+    background:#ffffff;
+}
+
+.skills-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:3rem;
+
+    margin-top:4rem;
+
+}
+
+.skill-category{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:3rem;
+
+    box-shadow:var(--shadow);
+
+    border-top:5px solid var(--primary);
+
+    transition:.3s ease;
+
+}
+
+.skill-category:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.skill-category h3{
+
+    font-size:2.2rem;
+
+    color:var(--primary);
+
+    margin-bottom:2rem;
+
+    text-align:center;
+
+}
+
+.skill-category ul{
+
+    list-style:none;
+
+}
+
+.skill-category ul li{
+
+    font-size:1.7rem;
+
+    color:var(--text-light);
+
+    padding:1rem 0;
+
+    border-bottom:1px solid #eeeeee;
+
+}
+
+.skill-category ul li:last-child{
+
+    border-bottom:none;
+
+}
+
+/* ===================================================
+   EXPERIENCE
+=================================================== */
+
+.experience{
+
+    background:#F8FAFC;
+
+}
+
+.experience .card{
+
+    max-width:900px;
+
+    margin:3rem auto;
+
+}
+
+.experience .card h3{
+
+    font-size:2.4rem;
+
+}
+
+.experience .card p{
+
+    line-height:1.8;
+
+}
+
+/* ===================================================
+   PROJECTS
+=================================================== */
+
+.projects{
+
+    background:#ffffff;
+
+}
+
+.projects .card{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.projects ul{
+
+    margin-top:2rem;
+
+}
+
+.projects li{
+
+    font-size:1.7rem;
+
+    margin-bottom:1rem;
+
+    color:var(--text-light);
+
+}
+
+/* ===================================================
+   CERTIFICATIONS
+=================================================== */
+
+.certifications{
+
+    background:#F8FAFC;
+
+}
+
+.certifications .card{
+
+    max-width:900px;
+
+    margin:3rem auto;
+
+}
+
+.certifications .card p{
+
+    margin-top:1rem;
+
+}
+
+/* ===================================================
+   CONTACT
+=================================================== */
+
+.contact{
+
+    background:white;
+
+}
+
+.contact .container{
+
+    max-width:800px;
+
+}
+
+.contact p{
+
+    font-size:1.9rem;
+
+    margin:2rem 0;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:1.5rem;
+
+    color:var(--text);
+
+}
+
+.contact i{
+
+    width:35px;
+
+    text-align:center;
+
+    color:var(--primary);
+
+    font-size:2.2rem;
+
+}
+
+.contact a{
+
+    color:var(--primary);
+
+    transition:.3s;
+
+}
+
+.contact a:hover{
+
+    color:var(--secondary);
+
+    text-decoration:underline;
+
+}
+
+/* ===================================================
+   FOOTER
+=================================================== */
+
+footer{
+
+    background:var(--primary);
+
+    color:white;
+
+    text-align:center;
+
+    padding:3rem 2rem;
+
+}
+
+footer p{
+
+    font-size:1.6rem;
+
+    margin:.8rem 0;
+
+}
+
+/* ===================================================
+   SIMPLE FADE ANIMATION
+=================================================== */
+
+.card,
+.skill-category{
+
+    animation:fadeUp .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===================================================
+   PART 3
+   RESPONSIVE DESIGN & FINAL POLISH
+=================================================== */
+
+/* Smooth transition for all elements */
+
+*{
+    transition:0.3s ease;
+}
+
+/* Images */
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+/* Links */
+
+a{
+    text-decoration:none;
+}
+
+/* Lists */
+
+ul{
+    list-style-position:inside;
+}
+
+/* Better spacing for paragraphs */
+
+p{
+    line-height:1.8;
+}
+
+/* Better spacing for list items */
+
+li{
+    line-height:1.8;
+}
+
+/* Section spacing */
+
+section{
+    scroll-margin-top:100px;
+}
+
+/* Card hover */
+
+.card:hover{
+
+    box-shadow:0 12px 30px rgba(0,0,0,.15);
+
+}
+
+/* Skills hover */
+
+.skill-category:hover{
+
+    background:#F9FBFF;
+
+    border-top:5px solid var(--secondary);
+
+}
+
+/* Button hover */
+
+.btn:active{
+
+    transform:scale(.98);
+
+}
+
+/* Navigation Hover Animation */
+
+nav a{
+
+    position:relative;
+
+}
+
+nav a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-6px;
+
+    width:0;
+
+    height:3px;
+
+    background:var(--secondary);
+
+    transition:.3s;
+
+}
+
+nav a:hover::after,
+
+nav a.active::after{
+
+    width:100%;
+
+}
+
+/* Profile image animation */
+
+.profile-img img:hover{
+
+    transform:scale(1.05) rotate(2deg);
+
+}
+
+/* Home text animation */
+
+.home-content h1{
+
+    animation:slideLeft 1s ease;
+
+}
+
+.home-content h3{
+
+    animation:slideRight 1.2s ease;
+
+}
+
+.home-content p{
+
+    animation:fadeIn 1.5s ease;
+
+}
+
+/* Keyframes */
+
+@keyframes slideLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes slideRight{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+/* ===================================================
+   TABLET RESPONSIVE
+=================================================== */
+
+@media(max-width:992px){
+
+.container{
+
+    width:92%;
+
+}
+
+.home .container{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.home-content{
+
+    margin-top:4rem;
+
+}
+
+.profile-img img{
+
+    width:250px;
+
+    height:250px;
+
+}
+
+.home-content h1{
+
+    font-size:4.5rem;
+
+}
+
+.home-content h3{
+
+    font-size:2.5rem;
+
+}
+
+.home-content p{
+
+    margin:auto;
+
+}
+
+nav{
+
+    gap:2rem;
+
+}
+
+nav a{
+
+    font-size:1.6rem;
+
+}
+
+}
+
+/* ===================================================
+   MOBILE RESPONSIVE
+=================================================== */
+
+@media(max-width:768px){
+
+header{
+
+    padding:0;
+
+}
+
+header .container{
+
+    flex-direction:column;
+
+    padding:2rem;
+
+}
+
+.logo{
+
+    margin-bottom:2rem;
+
+}
+
+nav{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:1.5rem;
+
+}
+
+nav a{
+
+    font-size:1.5rem;
+
+}
+
+section{
+
+    padding:9rem 0 6rem;
+
+}
+
+section h2{
+
+    font-size:3.2rem;
+
+}
+
+.home-content h1{
+
+    font-size:3.8rem;
+
+}
+
+.home-content h3{
+
+    font-size:2.2rem;
+
+}
+
+.home-content p{
+
+    font-size:1.6rem;
+
+}
+
+.profile-img img{
+
+    width:220px;
+
+    height:220px;
+
+}
+
+.card{
+
+    padding:2rem;
+
+}
+
+.card h3{
+
+    font-size:2rem;
+
+}
+
+.card p,
+
+.card li{
+
+    font-size:1.6rem;
+
+}
+
+.skills-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.contact p{
+
+    font-size:1.6rem;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    gap:.8rem;
+
+}
+
+footer p{
+
+    font-size:1.4rem;
+
+}
+
+}
+
+/* ===================================================
+   SMALL MOBILE
+=================================================== */
+
+@media(max-width:480px){
+
+.logo{
+
+    font-size:2.4rem;
+
+}
+
+.home-content h1{
+
+    font-size:3.2rem;
+
+}
+
+.home-content h3{
+
+    font-size:2rem;
+
+}
+
+.home-content p{
+
+    font-size:1.5rem;
+
+}
+
+.profile-img img{
+
+    width:180px;
+
+    height:180px;
+
+}
+
+.btn{
+
+    padding:1.2rem 2.5rem;
+
+    font-size:1.6rem;
+
+}
+
+section h2{
+
+    font-size:2.8rem;
+
+}
+
+}
+
+/* ===================================================
+   SCROLLBAR
+=================================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#E8EDF5;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--secondary);
+
+}
+
+/* ===================================================
+   TEXT SELECTION
+=================================================== */
+
+::selection{
+
+    background:var(--primary);
+
+    color:white;
+
+}
